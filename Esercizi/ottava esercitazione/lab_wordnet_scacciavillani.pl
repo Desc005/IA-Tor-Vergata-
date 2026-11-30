@@ -6,5 +6,8 @@ info_parola(Parola, ID, Tipo, Significato) :-
     s(ID, _, Parola, Tipo, _, _),
     g(ID, Significato).
 
+sinonimi(Parola, SynCat, ListaSinonimi) :-
+    s(ID, _, Parola, SynCat, _, _),
+
 
 
