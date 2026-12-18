@@ -2,7 +2,10 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/prima-lezione.iml" filepath="$PROJECT_DIR$/.idea/prima-lezione.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/IA-Tor-Vergata-.iml" filepath="$PROJECT_DIR$/.idea/IA-Tor-Vergata-.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/dodicesima-esercitazione.iml" filepath="$PROJECT_DIR$/.idea/dodicesima-esercitazione.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/lab-dt-plots.iml" filepath="$PROJECT_DIR$/.idea/lab-dt-plots.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/quarta-esercitazione.iml" filepath="$PROJECT_DIR$/.idea/quarta-esercitazione.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/the-hidden-maze.iml" filepath="$PROJECT_DIR$/.idea/the-hidden-maze.iml" />
     </modules>
   </component>
